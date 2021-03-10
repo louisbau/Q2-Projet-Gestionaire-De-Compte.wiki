@@ -1,12 +1,12 @@
 ## Projet : Gestionnaires de Comptes
 ### Accueil
-* [Home](https://github.com/Logan-Montalto/Projet-gestionnaire-de-comptes/wiki)
-* [Présentation et Maquettes](https://github.com/Logan-Montalto/Projet-gestionnaire-de-comptes/wiki/Pr%C3%A9sentation-et-Maquettes)
-* [Client et Interactions](https://github.com/Logan-Montalto/Projet-gestionnaire-de-comptes/wiki/Client-et-Interactions)
-* [Organisation et Outils](https://github.com/Logan-Montalto/Projet-gestionnaire-de-comptes/wiki/Organisation-et-Outils)
-* [User Stories](https://github.com/Logan-Montalto/Projet-gestionnaire-de-comptes/wiki/User-Stories)
+* [Home](https://github.com/louisbau/Q2-Projet-Gestionaire-De-Compte/wiki)
+* [Présentation et Maquettes](https://github.com/louisbau/Q2-Projet-Gestionaire-De-Compte/wiki/Pr%C3%A9sentation-et-Maquettes)
+* [Client et Interactions](https://github.com/louisbau/Q2-Projet-Gestionaire-De-Compte/wiki/Client-et-Interactions)
+* [Organisation et Outils](https://github.com/louisbau/Q2-Projet-Gestionaire-De-Compte/wiki/Organisation-et-Outils)
+* [User Stories](https://github.com/louisbau/Q2-Projet-Gestionaire-De-Compte/wiki/User-Stories)
 <br><br/>
-* [Technologies Backend (Coté Serveur)](https://github.com/Logan-Montalto/Projet-gestionnaire-de-comptes/wiki/Technologies-Backend-(cot%C3%A9-Serveur))
-* [Technologies Frontend (Coté Client)](https://github.com/Logan-Montalto/Projet-gestionnaire-de-comptes/wiki/Technologies-Frontend-(Cot%C3%A9-Client))
-* [Base de données](https://github.com/Logan-Montalto/Projet-gestionnaire-de-comptes/wiki/Base-de-donn%C3%A9es)
-* [Arborescence et fichiers utilisés](https://github.com/Logan-Montalto/Projet-gestionnaire-de-comptes/wiki/Arborescence-et-fichiers-utilis%C3%A9s)
+* [Technologies Backend (Coté Serveur)](https://github.com/louisbau/Q2-Projet-Gestionaire-De-Compte/wiki/Technologies-Backend-(cot%C3%A9-Serveur))
+* [Technologies Frontend (Coté Client)](https://github.com/louisbau/Q2-Projet-Gestionaire-De-Compte/wiki/Technologies-Frontend-(Cot%C3%A9-Client))
+* [Base de données](https://github.com/louisbau/Q2-Projet-Gestionaire-De-Compte/wiki/Base-de-donn%C3%A9es)
+* [Arborescence et fichiers utilisés](https://github.com/louisbau/Q2-Projet-Gestionaire-De-Compte/wiki/Arborescence-et-fichiers-utilis%C3%A9s)
