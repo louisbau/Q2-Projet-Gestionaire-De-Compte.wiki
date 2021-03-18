@@ -7,4 +7,4 @@ puissant framework PHP, il offre une grande flexibilité.
 
 * bonne sécurité
 
-* Symfony repond parfaitement pour la création d'un site, utilisation des webservices, API
+* Symfony répond parfaitement pour la création d'un site, utilisation des webservices, API
