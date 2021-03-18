@@ -1,4 +1,4 @@
-- My SQL
+# My SQL :
 * Développement complet des applications
 * Facilité de gestion
 * Liberté et soutien Open Source
