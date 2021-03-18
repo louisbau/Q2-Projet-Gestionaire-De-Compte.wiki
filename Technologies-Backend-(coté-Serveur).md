@@ -3,6 +3,6 @@
 Facile pour les tests et débogage, grâce a un outil de Symfony qui apporte toutes les informations nécessaires, avec des détails précis.
 De plus:
 
-** bonne sécurité
+* bonne sécurité
 
-** utiliser Symfony pour la création d'un site
+* utiliser Symfony pour la création d'un site
