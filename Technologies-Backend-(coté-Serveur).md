@@ -1,4 +1,4 @@
-- Symfony : puissant framework PHP, il offre une grande flexibilité.
+Symfony : puissant framework PHP, il offre une grande flexibilité.
 
 * une grande communauté derrière, de la documentation forum etc..
 
