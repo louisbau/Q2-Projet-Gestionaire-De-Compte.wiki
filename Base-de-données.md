@@ -22,11 +22,17 @@ MongoDB est un système de base de donnée orienté objet, dynamique, stable, sc
 * très bonne sécurité
 
 
-# comparatif :
+# Comparatif :
 
 * MongoDB représente les données comme des documents JSON tandis que MySQL représente les données dans des tables et des lignes.
 * Dans MongoDB, vous n'avez pas besoin de définir le schéma tandis que dans MySQL, vous devez définir vos tables et colonnes
 * MongoDB ne prend pas en charge JOIN mais MySQL prend en charge les opérations JOIN.
 * MongoDB utilise JavaScript comme langage de requête tandis que MySQL utilise le langage de requête structuré (SQL).
 * MongoDB est un choix idéal si vous avez des données non structurées et / ou structurées avec un potentiel de croissance rapide tandis que MYSQL est un excellent choix si vous avez des données structurées et avez besoin d'une base de données relationnelle traditionnelle. 
+
+# Choix : MySQL
+
+Nous avons choisit MySQL car il est complet pour le développement de notre applications, la gestion sera plus facile avec des tables, MySQL est le plus performant avec énormément de documentation et la sécurité sera meilleure. 
+
+
 
