@@ -2,4 +2,4 @@
 
 En tant qu'utilisateur du programme,  j'aimerais avoir la possibilité de mettre à jour sur le site web mes données modifiées sur mes jeux afin de pouvoir être à jour sur le site.
 
-<p align="right">[[img/user story 7.png]]</p>
+![user story 7](https://user-images.githubusercontent.com/64018717/113043346-96735a80-919c-11eb-856a-79d6f9c4b0b2.png)
