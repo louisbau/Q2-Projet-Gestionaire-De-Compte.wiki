@@ -42,6 +42,10 @@ git commit
 
 ## Push la branche de fonctionnalité vers master : 
 
+import d'une branche source vers ma branche
+
+git merge <branche_source>
+
 Cette commande push new-feature vers master
 
 git push -u origin new-feature
