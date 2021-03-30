@@ -5,9 +5,12 @@
 * [Client et Interactions](https://github.com/louisbau/Q2-Projet-Gestionaire-De-Compte/wiki/Client-et-Interactions)
 * [Organisation et Outils](https://github.com/louisbau/Q2-Projet-Gestionaire-De-Compte/wiki/Organisation-et-Outils)
 * [User Stories](https://github.com/louisbau/Q2-Projet-Gestionaire-De-Compte/wiki/User-Stories)
-#### User Stories Personnelles:
-* [User Stories Personnelles](https://github.com/louisbau/Q2-Projet-Gestionaire-De-Compte/wiki/User-Stories-Personnelles)
-#### Outils:
+### User Stories Personnelles:
+* [Liam](https://github.com/louisbau/Q2-Projet-Gestionaire-De-Compte/wiki/User-Stories-Personnelles)
+* [Louis]
+* [Logan]
+* [Dodie]
+### Outils:
 * [Technologies Backend (Coté Serveur)](https://github.com/louisbau/Q2-Projet-Gestionaire-De-Compte/wiki/Technologies-Backend-(cot%C3%A9-Serveur))
 * [Technologies Frontend (Coté Client)](https://github.com/louisbau/Q2-Projet-Gestionaire-De-Compte/wiki/Technologies-Frontend-(Cot%C3%A9-Client))
 * [Base de données](https://github.com/louisbau/Q2-Projet-Gestionaire-De-Compte/wiki/Base-de-donn%C3%A9es)
