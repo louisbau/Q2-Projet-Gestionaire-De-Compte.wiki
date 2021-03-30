@@ -1,6 +1,8 @@
 # My SQL : 
+
 My SQL est la base de données open source la plus populaire au monde, les plus grosse société web lui font confiance tel que google, FB, Yahoo, elle a aussi une grosse communauté derrière.
 <br></br>
+
 * Développement complet des applications
 * Facilité de gestion
 * Liberté et soutien Open Source
@@ -8,3 +10,13 @@ My SQL est la base de données open source la plus populaire au monde, les plus 
 * Points forts sur le Web et Data Warehouse
 * Haute disponibilité
 * Performant
+
+# MongoDB : 
+
+MongoDB est un système de base de donnée orienté objet, dynamique, stable, scalable et sans SQL. Les objets sont stockés sous format JSON dans des documents séparés. Au lieu de stocker les données sous format de tables avec des valeurs, on utilise une hiérarchie.
+
+* Le support proposé par MongoDB est de très bonne qualité
+* très bonne sécurité
+
+
+MongoDB utilise JavaScript comme langage de requête tandis que MySQL utilise le langage de requête structuré (SQL). MongoDB est un choix idéal si vous avez des données non structurées et / ou structurées avec un potentiel de croissance rapide tandis que MYSQL est un excellent choix si vous avez des données structurées et avez besoin d'une base de données relationnelle traditionnelle.
