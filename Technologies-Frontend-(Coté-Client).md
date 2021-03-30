@@ -20,6 +20,15 @@ Le principal avantage du Framework VueJs c’est qu’il est facile à utiliser,
 Nous avons choisi React car son implémentation dans des anciennes applications reste très simple et pour les applications mobiles performantes et professionnelles le React Native reste meilleur par rapport à Angular et VueJs.
 
 # Material-UI : 
-* framework CSS très puissant
-* il permait de développer, concevoir très facilement et rapidement
-* Est un language basé sur du react.
+Material-UI est un projet open-source qui comprend des composants React qui implémentent la conception matérielle de Google.
+
+## Avantages:
+* Material UI permet de concevoir des applications qui s’ajustent parfaitement et automatiquement à n’importe quels devices.
+* Material UI est une bibliothèque de composants basée sur React. Ils peuvent s’utiliser indépendamment les uns des autres, et ils ne requièrent aucune autre librairie pour fonctionner. Ce qui la rend légère les applis qui sont basées sur lui se chargent rapidement et n’ont aucun souci de performance.
+
+## Comparatif:
+### Bootstrap:
+Bootstrap est une bibliothèque orientée mobile, elle permet de proposer les contenus essentiels sur les petits supports, et une fois qu’on passe aux écrans larges de faire apparaître les contenus secondaires. Bootstrap dépend énormément de la bibliothèque Jquery et plusieurs de ces composants ne peuvent pas fonctionnés sans Jquery (popup, carousel,popover, etc).
+
+## Conclusion:
+Nous avons choisi Material UI car c'est une bibliothèque de composants basée sur React et que nous comptons utilisé react en tant que framework.
