@@ -7,11 +7,9 @@ React est une bibliothèque JavaScript libre développée par Facebook depuis 20
 * La page est rafraichie à chaque changement
 * language simple, (libre car n'imposant aucune bibliothèque spécifique pour la data)
 * une grosse communauté derrière en cas d'aide <br><br/>
-
 ## Inconvénients:
 * Très peu de documentation officielle
 * Malgré la légèreté de la syntaxe, React requiert une connaissance approfondie pour intégrer l’interface utilisateur au framework MVC.
-
 
 # Material-UI : 
 * framework CSS très puissant
