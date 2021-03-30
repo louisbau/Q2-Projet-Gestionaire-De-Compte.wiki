@@ -9,7 +9,7 @@
 * [Liam](https://github.com/louisbau/Q2-Projet-Gestionaire-De-Compte/wiki/Liam-User-Stories-Personnelles)
 * [Louis](https://github.com/louisbau/Q2-Projet-Gestionaire-De-Compte/wiki/Louis-User-Stories-Personnelles)
 * [Logan](https://github.com/louisbau/Q2-Projet-Gestionaire-De-Compte/wiki/Logan-User-Stories-Personnelles)
-* [Dodie](https://github.com/louisbau/Q2-Projet-Gestionaire-De-Compte/wiki/Dodie-User-Stories-Personnelles)
+* [Devashish](https://github.com/louisbau/Q2-Projet-Gestionaire-De-Compte/wiki/Dodie-User-Stories-Personnelles)
 ### Outils:
 * [Technologies Backend (Coté Serveur)](https://github.com/louisbau/Q2-Projet-Gestionaire-De-Compte/wiki/Technologies-Backend-(cot%C3%A9-Serveur))
 * [Technologies Frontend (Coté Client)](https://github.com/louisbau/Q2-Projet-Gestionaire-De-Compte/wiki/Technologies-Frontend-(Cot%C3%A9-Client))
