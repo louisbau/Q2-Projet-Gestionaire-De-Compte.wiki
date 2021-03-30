@@ -7,8 +7,9 @@ Le principe de base du workflow de branche par fonctionnalité est que chaque fo
 Les branches permettent non seulement de développer des fonctionnalités de manière isolée, mais aussi de discuter des changements grâce aux pull requests.
 Une fois qu'un développeur a terminé de travailler sur une fonctionnalité, il ne fait pas directement un merge dans master. Au lieu de cela, il « pushe » la branche de fonctionnalité vers le serveur central et fait une pull request pour demander de merger ses ajouts dans master.
 Les autres développeurs ont ainsi la possibilité d'examiner les changements avant que ceux-ci ne soient intégrés à la base de code principale.
-
+<br></br>
 ![img_workflow](https://user-images.githubusercontent.com/63115818/113043679-126da280-919d-11eb-854c-0a43809dae6f.png)
+<br></br>
 
 
 
