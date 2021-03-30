@@ -6,7 +6,10 @@ En tant qu'utilisateur du programme, j'aimerais un formulaire de connexion si é
 
 Le formulaire de connexion contiendra 2 champs : pseudo et mot-de-passe, ainsi qu'un bouton connexion.
 
-![form_connexion](https://user-images.githubusercontent.com/63115818/113051827-b4de5380-91a6-11eb-9fca-25546a08df0b.png)
+
+![form_connexion (2)](https://user-images.githubusercontent.com/63115818/113052096-02f35700-91a7-11eb-888f-18662553dea8.png)
+
+
 
 
 
