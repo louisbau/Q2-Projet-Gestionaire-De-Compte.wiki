@@ -10,7 +10,13 @@ React est une bibliothèque JavaScript libre développée par Facebook depuis 20
 ## Inconvénients:
 * Très peu de documentation officielle
 * Malgré la légèreté de la syntaxe, React requiert une connaissance approfondie pour intégrer l’interface utilisateur au framework MVC.
+## Comparatif:
+### Angular: 
+Angular offre un framework officiel de JavaScript et ne documentation très étoffée qui permet aux développeurs de trouver toutes les informations nécessaires rapidement mais il est impossibilité de changer de framework en cours de route : une application doit être développée en Angular du début à la fin on peut noter aussi des problèmes de migration d’une version à une autre.
+### VueJs:
+Le principal avantage du Framework VueJs c’est qu’il est facile à utiliser, la performance est aussi l’un des avantages les plus importants de VueJs puisqu’il est plus performant qu’Angular et React mais pour les applications mobiles l’utilisation du Vue Native reste méconnue et ça lui nécessite encore beaucoup d’améliorations.
 
+## Conclusion;
 
 # Material-UI : 
 * framework CSS très puissant
