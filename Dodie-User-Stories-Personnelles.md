@@ -1,8 +1,10 @@
+# User Stories Personnelles:
+
 << En tant qu'utilisateur du programme, j'aimerais un formulaire de connexion si étant déjà inscrit sur le site web, afin de facilité et permettre la récupération des données de l'utilisateur.>>
 
-# 1.Création du formulaire de connexion
+## 1.Création du formulaire de connexion
 
-# 2.Liaison formulaire à la base de données 
+## 2.Liaison formulaire à la base de données 
 
-# 3.récuperation des informations de la base de données depuis le site
+## 3.récuperation des informations de la base de données depuis le site
 
