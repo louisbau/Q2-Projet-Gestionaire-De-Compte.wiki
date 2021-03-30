@@ -12,7 +12,8 @@ Le formulaire d'inscription contiendra 7 champs : pseudo, mot-de-passe, nom, pr�
 
 ## 3.Liaison formulaire à la base de données 
 
-Les buttons s'enregistrer et connexion enverront les informations du formulaire à la base de données, premièrement une vérification du pseudo, si le pseudo existe déjà demande
+Les buttons s'enregistrer et connexion enverront les informations du formulaire à la base de données, ensuite une vérification du pseudo, les pseudo du site web seront unique.
+toutes les informations concernant l'utilisateur seront stocker dans la base de données.
 
 
 ## 4.Récuperation des informations de la base de données depuis le site
