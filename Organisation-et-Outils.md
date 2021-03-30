@@ -8,6 +8,8 @@ Les branches permettent non seulement de développer des fonctionnalités de man
 Une fois qu'un développeur a terminé de travailler sur une fonctionnalité, il ne fait pas directement un merge dans master. Au lieu de cela, il « pushe » la branche de fonctionnalité vers le serveur central et fait une pull request pour demander de merger ses ajouts dans master.
 Les autres développeurs ont ainsi la possibilité d'examiner les changements avant que ceux-ci ne soient intégrés à la base de code principale.
 
+https://wac-cdn.atlassian.com/dam/jcr:a9cea7b7-23c3-41a7-a4e0-affa053d9ea7/04%20(1).svg?cdnVersion=1525
+
 ## Commencez par la branche master : 
 
 Toutes les branches de fonctionnalité sont créées à partir de l'état du code d'un projet.
@@ -18,13 +20,13 @@ git checkout master <br></br>
 
 ## Créer une nouvelle branche : 
 
-création d'un branche
+Création d'un branche
 
 git branch <nom_branche>
 
 ## Déplacement : 
 
-permet de se déplacer dans une branche
+Permet de se déplacer dans une branche
 
 git checkout <nom_branche>
 
@@ -46,13 +48,17 @@ git commit <nom_branche>
 
 ## Push la branche de fonctionnalité vers master : 
 
-import d'une branche source vers ma branche
+Import d'une branche source vers ma branche
 
 git merge <branche_source>
 
 Cette commande push new-feature vers master
 
 git push -u origin new-feature
+
+# Choix : 
+
+Nous avons opté pour ce workflow car il permet à chaque développer de travailler en autonomie, ce workflow nous permet aussi de s'organiser ensemble sur nos fonctionnalité, il encourage aussi la collaboration avec les autres développer de l'équipe par le biais de pull request et revues de merge, de voir l'état d'avancement du projet, de plus les autres développer peuvent avoir accès à nos commit pour nous aider ou exploiter le code.
 
 # Outils
 Lien vers notre Trello --> https://trello.com/projetgestionnairedecomptes
