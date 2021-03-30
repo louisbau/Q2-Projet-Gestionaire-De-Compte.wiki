@@ -14,9 +14,7 @@ Toutes les branches de fonctionnalité sont créées à partir de l'état du cod
 
 Pull des derniers commits, puis réinitialise la copie de la branche master pour qu'elle soit la plus récente.
 
-git checkout master
-git fetch origin 
-git reset --hard origin/master
+git checkout master <br></br>
 
 ## Créer une nouvelle branche : 
 
