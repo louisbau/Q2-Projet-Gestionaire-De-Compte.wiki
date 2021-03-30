@@ -38,11 +38,11 @@ git status <nom_branche>
 
 ## Ajoutez : 
 
-git add <some-file>
+git add <nom_branche>
 
 ## Commitez : 
 
-git commit
+git commit <nom_branche>
 
 ## Push la branche de fonctionnalité vers master : 
 
