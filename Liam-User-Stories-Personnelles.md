@@ -13,4 +13,5 @@ avec un bouton pour valider les modifications et un bouton pour pouvoir les annu
 <br></br>
 - mode <b>'édition'</b>
 <br></br>
+<br></br>
 ![user story 7 2](https://user-images.githubusercontent.com/64018717/113046765-bad13600-91a0-11eb-8dcc-081e43c1f7ca.png)
