@@ -36,9 +36,9 @@ git add <some-file>
 
 git commit
 
-## Push la branche de fonctionnalité vers le master : 
+## Push la branche de fonctionnalité vers master : 
 
-Cette commande push new-feature vers le master
+Cette commande push new-feature vers master
 
 git push -u origin new-feature
 
