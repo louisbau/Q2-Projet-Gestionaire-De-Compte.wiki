@@ -4,9 +4,16 @@ En tant qu'utilisateur du programme, j'aimerais un formulaire de connexion si é
 
 ## 1.Création du formulaire de connexion
 
+Le formulaire de connexion contiendra 2 champs : pseudo et mot-de-passe, ainsi qu'un bouton connexion.
+
 ## 2.Création formulaire inscription
 
+Le formulaire d'inscription contiendra 7 champs : pseudo, mot-de-passe, nom, prénom, âge, sexe,  e-mail, ainsi qu'un bouton s'enregistrer.
+
 ## 3.Liaison formulaire à la base de données 
+
+Les buttons s'enregistrer et connexion enverront les informations du formulaire à la base de données, premièrement une vérification du pseudo, si le pseudo existe déjà demande
+
 
 ## 4.Récuperation des informations de la base de données depuis le site
 
