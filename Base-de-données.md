@@ -15,6 +15,9 @@ My SQL est la base de données open source la plus populaire au monde, les plus 
 
 MongoDB est un système de base de donnée orienté objet, dynamique, stable, scalable et sans SQL. Les objets sont stockés sous format JSON dans des documents séparés. Au lieu de stocker les données sous format de tables avec des valeurs, on utilise une hiérarchie.
 
+* orientation document
+* excellence performance
+* system de gestion en JSON
 * Le support proposé par MongoDB est de très bonne qualité
 * très bonne sécurité
 
