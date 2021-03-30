@@ -18,4 +18,4 @@ toutes les informations concernant l'utilisateur seront stocker dans la base de 
 
 ## 4.Récuperation des informations de la base de données depuis le site
 
-Une les vérifications terminé, les informations sont récupéré et affiché.
+Une fois les vérifications terminé, les informations sont récupéré et affiché.
