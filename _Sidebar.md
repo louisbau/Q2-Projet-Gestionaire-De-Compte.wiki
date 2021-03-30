@@ -6,7 +6,7 @@
 * [Organisation et Outils](https://github.com/louisbau/Q2-Projet-Gestionaire-De-Compte/wiki/Organisation-et-Outils)
 * [User Stories](https://github.com/louisbau/Q2-Projet-Gestionaire-De-Compte/wiki/User-Stories)
 ### User Stories Personnelles:
-* [Liam](https://github.com/louisbau/Q2-Projet-Gestionaire-De-Compte/wiki/Liam User Stories Personnelles)
+* [Liam](https://github.com/louisbau/Q2-Projet-Gestionaire-De-Compte/wiki/User-Stories-Personnelles)
 * [Louis](https://github.com/louisbau/Q2-Projet-Gestionaire-De-Compte/wiki/User-Stories-Personnelles)
 * [Logan](https://github.com/louisbau/Q2-Projet-Gestionaire-De-Compte/wiki/User-Stories-Personnelles)
 * [Dodie](https://github.com/louisbau/Q2-Projet-Gestionaire-De-Compte/wiki/User-Stories-Personnelles)
