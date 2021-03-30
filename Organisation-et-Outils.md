@@ -31,6 +31,9 @@ git checkout -b <nom_branche>
 ## Mettre à jour : 
 
 git merge master
+
+## Status
+
 git status
 
 ## Ajoutez : 
