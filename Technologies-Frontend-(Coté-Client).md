@@ -16,7 +16,8 @@ Angular offre un framework officiel de JavaScript et ne documentation très éto
 ### VueJs:
 Le principal avantage du Framework VueJs c’est qu’il est facile à utiliser, la performance est aussi l’un des avantages les plus importants de VueJs puisqu’il est plus performant qu’Angular et React mais pour les applications mobiles l’utilisation du Vue Native reste méconnue et ça lui nécessite encore beaucoup d’améliorations.
 
-## Conclusion;
+## Conclusion:
+Nous avons choisi React car son implémentation dans des anciennes applications reste très simple et pour les applications mobiles performantes et professionnelles le React Native reste meilleur par rapport à Angular et VueJs.
 
 # Material-UI : 
 * framework CSS très puissant
