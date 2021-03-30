@@ -58,7 +58,7 @@ git merge <branche_source>
 
 Cette commande push <nom_branche> vers master
 
-git push -u origin new-feature
+git push -u origin <nom_branche>
 
 # Choix : 
 
