@@ -20,6 +20,10 @@ git reset --hard origin/master
 
 ## Créer une nouvelle branche : 
 
+création d'un branche
+
+git branch <nom_branche>
+
 Une nouvelle branhce nommée new-feature, -b : indiquera à Git de créer la branche
 
 git checkout -b new-feature
