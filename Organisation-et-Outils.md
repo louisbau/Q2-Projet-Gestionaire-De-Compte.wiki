@@ -24,9 +24,9 @@ création d'un branche
 
 git branch <nom_branche>
 
-Une nouvelle branhce nommée new-feature, -b : indiquera à Git de créer la branche
+Une nouvelle branhce nommée <nom_branche>, -b : indiquera à Git de créer la branche
 
-git checkout -b new-feature
+git checkout -b <nom_branche>
 
 ## Mettre à jour : 
 
