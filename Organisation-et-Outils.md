@@ -30,6 +30,7 @@ git checkout -b new-feature
 
 ## Mettre à jour : 
 
+git merge master
 git status
 
 ## Ajoutez : 
