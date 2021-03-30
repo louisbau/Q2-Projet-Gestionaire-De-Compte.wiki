@@ -7,7 +7,7 @@ Les données telles que celle du champ Username le champ Password et le commenta
 * un bouton pour pouvoir développer la fiche lier au compte et accéder aux informations.
 * un bouton de réglage pour pouvoir modifier ou bien ajouter nos informations si cela est nécessaire: 
 Celui-ci une fois cliqué nous permettra d'accéder a un mode "édition" avec des champs a remplir/modifier.
-##### Dans ce mode édition deux autres boutons seront affichés: 
+Dans ce mode édition deux autres boutons seront affichés: 
 * un bouton pour valider les modifications.
 * un bouton pour pouvoir les annuler.
 
