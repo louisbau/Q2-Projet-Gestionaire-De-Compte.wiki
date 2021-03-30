@@ -24,9 +24,11 @@ création d'un branche
 
 git branch <nom_branche>
 
-Une nouvelle branhce nommée <nom_branche>, -b : indiquera à Git de créer la branche
+## Déplacement : 
 
-git checkout -b <nom_branche>
+permet de se déplacer dans une branche
+
+git checkout <nom_branche>
 
 ## Mettre à jour : 
 
