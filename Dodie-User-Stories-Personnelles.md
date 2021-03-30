@@ -6,6 +6,7 @@ En tant qu'utilisateur du programme, j'aimerais un formulaire de connexion si é
 
 Le formulaire de connexion contiendra 2 champs : pseudo et mot-de-passe, ainsi qu'un bouton connexion.
 
+
 ## 2.Création formulaire inscription
 
 Le formulaire d'inscription contiendra 7 champs : pseudo, mot-de-passe, nom, prénom, âge, sexe,  e-mail, ainsi qu'un bouton s'enregistrer.
