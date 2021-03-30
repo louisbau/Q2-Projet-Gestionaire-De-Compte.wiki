@@ -56,7 +56,7 @@ Import d'une branche source vers ma branche
 
 git merge <branche_source>
 
-Cette commande push new-feature vers master
+Cette commande push <nom_branche> vers master
 
 git push -u origin new-feature
 
