@@ -38,6 +38,10 @@ git commit
 
 ## Push la branche de fonctionnalité vers le master : 
 
+Cette commande push new-feature vers le master
+
+git push -u origin new-feature
+
 # Outils
 Lien vers notre Trello --> https://trello.com/projetgestionnairedecomptes
 
