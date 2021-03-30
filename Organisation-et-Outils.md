@@ -34,7 +34,7 @@ git merge master
 
 ## Status
 
-git status
+git status <nom_branche>
 
 ## Ajoutez : 
 
