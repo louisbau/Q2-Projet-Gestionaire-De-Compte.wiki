@@ -3,4 +3,4 @@ Notre groupe de projet se compose de 4 élèves de 2ème année en Technologie d
 
 lancer le project :
 `symfony server:start`
-`yarn encore dev --watcg`
+`yarn encore dev --watch`
