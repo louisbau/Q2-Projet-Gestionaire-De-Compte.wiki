@@ -14,7 +14,7 @@ Conditions des champs :
 
 ![image](https://user-images.githubusercontent.com/63115818/115460023-0b7c0200-a228-11eb-892c-94c633330d84.png)
 
-* Une fois le formulaire valider, une requête sera envoyé à la base de données pour vérifier si le email est déjà utilisé
+* Une fois le formulaire valider, une requête sera envoyé à la base de données pour vérifier si le email est déjà utilisé dans la table user email
 
 * Si le email n'est pas disponible, message de prévention pour prévenir email non disponible
 
