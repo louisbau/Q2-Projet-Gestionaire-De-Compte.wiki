@@ -10,6 +10,5 @@ La liste devra être modifiable via 2 boutons :
 - un bouton pour pouvoir ajouter un compte à un jeu
 - un bouton pour supprimer le compte d'un jeu
 
-<p align="center">[[img/us_liste_compte.jpg]]</p>
-
-<p align="center">[[img/us_liste_compte_2.jpg]]</p>
+<p align="left">[[img/us_liste_compte.jpg]]</p>
+<p align="right">[[img/us_liste_compte_2.jpg]]</p>
