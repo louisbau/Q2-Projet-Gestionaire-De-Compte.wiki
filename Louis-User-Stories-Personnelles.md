@@ -9,3 +9,5 @@ En tant qu'utilisateur du programme, j'aimerais avoir la possibilité d'ajouter 
 Ici le jeu "Minecraft" a été ajouté.
 
 <p align="center">[[img/us_ajout_jeu_2.jpg]]</p>
+
+Une fois le jeu ajouté, une requête sera envoyé à la base de données pour vérifier si le jeu est déjà entré dans la table application.
