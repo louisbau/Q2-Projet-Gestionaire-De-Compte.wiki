@@ -22,3 +22,7 @@ Django est un framework open-source pour les applications Web backend basé sur 
 # Choix : 
 
 Symfony car le framework rend le développement de l'application web encre plus facile et plus rapide pour les utilisateurs se qui est un point important que nous voulons souligner.
+
+
+# Faker : 
+
