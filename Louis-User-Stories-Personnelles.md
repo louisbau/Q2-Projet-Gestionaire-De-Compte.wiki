@@ -6,4 +6,6 @@ En tant qu'utilisateur du programme, j'aimerais avoir la possibilité d'ajouter 
 
 <p align="center">[[img/us_ajout_jeu.jpg]]</p>
 
+Ici le jeu "Minecraft" a été ajouté.
+
 <p align="center">[[img/us_ajout_jeu_2.jpg]]</p>
