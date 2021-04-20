@@ -3,3 +3,5 @@
 En tant qu'utilisateur du programme, j'aimerais avoir la possibilité d'ajouter les jeux auxquels je joue sur le site web afin de créer une liste contenant tous mes jeux.
 
 <p align="center">[[img/us_ajout_jeu.jpg]]</p>
+
+<p align="center">[[img/us_ajout_jeu_2.jpg]]</p>
