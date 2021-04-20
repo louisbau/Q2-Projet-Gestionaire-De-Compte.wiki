@@ -2,7 +2,7 @@
 
 En tant qu'utilisateur du programme, j'aimerais avoir la possibilité d'ajouter les jeux auxquels je joue sur le site web afin de créer une liste contenant tous mes jeux.
 
-Un bouton d'ajout de jeu devra être 
+La liste de jeu devra être modifiable via un bouton qui servira pour ajouter un jeu à la liste.
 
 <p align="center">[[img/us_ajout_jeu.jpg]]</p>
 
