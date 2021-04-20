@@ -1,33 +1,27 @@
 # User Stories Personnelles :
 
-En tant qu'utilisateur du programme, j'aimerais un formulaire de connexion si étant déjà inscrit sur le site web, afin de facilité et permettre la récupération des données de l'utilisateur.
+En tant qu'utilisateur du programme, j'aimerais un formulaire d'inscription pour le site web, afin de permettre aux utilisateurs de s'inscrire sur le site web.
 
-## 1.Création du formulaire de connexion
+## 1.Création du formulaire d'inscription
 
-Le formulaire de connexion contiendra 2 champs : pseudo et mot-de-passe, ainsi qu'un bouton connexion.
+Le formulaire d'inscription contiendra 2 champs : email et mot-de-passe, ainsi qu'un bouton de validation du formulaire.
 
+Conditions des champs :  
 
-![form_connexion (2)](https://user-images.githubusercontent.com/63115818/113052096-02f35700-91a7-11eb-888f-18662553dea8.png)
-
-
-
-
-
-## 2.Création formulaire inscription
-
-Le formulaire d'inscription contiendra 7 champs : pseudo, mot-de-passe, nom, prénom, âge, sexe,  e-mail, ainsi qu'un bouton s'enregistrer.
+* les champs email et mot de passe doivent être remplis pour la validation
+* email unique et doit contenir '@'
 
 
-![form_connexion (3)](https://user-images.githubusercontent.com/63115818/113052873-f1f71580-91a7-11eb-91e1-32cc1115ddb1.png)
+![image](https://user-images.githubusercontent.com/63115818/115460023-0b7c0200-a228-11eb-892c-94c633330d84.png)
+
+* Une fois le formulaire valider, une requête sera envoyé à la base de données pour vérifier si le email est déjà utilisé
+
+* Si le email n'est pas disponible, message de prévention pour prévenir email non disponible
+
+* Si le email est libre, encodage dans la table user, auto incrémentation de l'ID, encodage de l'email qui est le même introduit par l'utilisateur dans le champ email, role_user doit être égale à 'ROLE_USER' et mot de passe crypter
 
 
 
-## 3.Liaison formulaire à la base de données 
-
-Les buttons s'enregistrer et connexion enverront les informations du formulaire à la base de données, ensuite une vérification du pseudo, les pseudo du site web seront unique.
-toutes les informations concernant l'utilisateur seront stocker dans la base de données.
 
 
-## 4.Récuperation des informations de la base de données depuis le site
 
-Une fois les vérifications terminé, les informations sont récupéré et affiché.
