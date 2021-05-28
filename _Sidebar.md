@@ -20,4 +20,4 @@
 * [API effectuer](https://github.com/louisbau/Q2-Projet-Gestionaire-De-Compte/wiki/Api-effecter-LOUIS)
 * [Arborescence et fichiers utilisés](https://github.com/louisbau/Q2-Projet-Gestionaire-De-Compte/wiki/Arborescence-et-fichiers-utilis%C3%A9s)
 * [API Documentation](https://github.com/louisbau/Q2-Projet-Gestionaire-De-Compte/wiki/API)
-* [USER STORIE LOUIS](https://github.com/louisbau/Q2-Projet-Gestionaire-De-Compte/wiki/Api-effecter-LOUIS)
+* [USER STORIE LOUIS](https://github.com/louisbau/Q2-Projet-Gestionaire-De-Compte/wiki/USER-STORIES-LOUIS)
