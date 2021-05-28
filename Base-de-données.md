@@ -38,4 +38,5 @@ Nous avons choisit MySQL car il est complet pour le développement de notre appl
 
 
 
-Réfèrence : R7
+Réfèrence : R7, R8
+
