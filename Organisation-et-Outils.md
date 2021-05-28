@@ -68,3 +68,5 @@ Nous avons opté pour ce workflow car il permet à chacun développer de travail
 Lien vers notre Trello --> https://trello.com/projetgestionnairedecomptes
 
 Lien vers notre Clockify --> https://clockify.me/tracker
+
+Réfèrence : R11
