@@ -17,3 +17,5 @@ présentation au client de la maquette, plus les demandes fonctionnelles ainsi q
 15/03/21:
 appel discord:
 présentation du premier prototype au client, amélioration des demandes fonctionnel et création de la base des données 
+
+Réfèrence : R1
