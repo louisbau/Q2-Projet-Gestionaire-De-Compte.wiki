@@ -35,4 +35,4 @@ MongoDB est un système de base de donnée orienté objet, dynamique, stable, sc
 Nous avons choisit MySQL car il est complet pour le développement de notre applications, la gestion sera plus facile avec des tables, MySQL est le plus performant avec énormément de documentation et la sécurité sera meilleure. 
 
 
-
+Réfèrence : R7
