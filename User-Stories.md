@@ -21,3 +21,6 @@
 - **US- 14** : `Ajout d'application associée` : En tant qu'utilisateur du programme, j'aimerais ajouter, associer des applications à notre site web afin d'avoir plus d'accès aux applications souvent utilisées.
 - **US- 15** : `Possibilité de description/note pour chaque compte` : En tant qu'utilisateur du programme, j'aimerais avoir la possibilité d'ajouter des notes sur chacun des comptes afin d'avoir une meilleure visibilité.
 - **US- 16** : `Réinitialisation du mot de passe` : En tant qu'utilisateur du programme, j'aimerais avoir la possibilité de réinitialiser mon mot de passe du compte du site web afin de permettre une meilleure sécurité de mon compte.
+
+
+Réfèrence : R1
