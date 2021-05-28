@@ -2,22 +2,24 @@
 Notre groupe de projet se compose de 4 élèves de 2ème année en Technologie de l'informatique : Louis Bauchau, Devashish Basnet, Liam Beaufils et Logan Montalto.
 
 
-si les route on changer : 
+
+## commande utilisé
+
+1. si les route on changer : 
 `yarn build`
 
 
 
-lancer le project :
+1. lancer le project :
 `symfony server:start`
 `yarn encore dev --watch`
 
-logo : https://www.mobygames.com/info/api
 
-logo créer : https://studio.tailorbrands.com/
 
 source : 
 * https://youtube.com/playlist?list=PLKgdkWe819ixRoJMWqQpebmUkqKaiTMBl
 * https://symfonycasts.com/
 * workflow : https://www.atlassian.com/fr/git/tutorials/comparing-workflows/gitflow-workflow
-* 
-* 
+
+
+REM : logo : https://www.mobygames.com/info/api | logo créer : https://studio.tailorbrands.com/
