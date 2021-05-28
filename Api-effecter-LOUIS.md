@@ -1,4 +1,4 @@
- 
+ # liste des routes répertorier par symfony 
 ```
 ---------------------------------- -------- -------- ------ --------------------------------------------
   Name                               Method   Scheme   Host   Path                                       
