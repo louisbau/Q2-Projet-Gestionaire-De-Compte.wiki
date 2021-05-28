@@ -23,4 +23,4 @@
 - **US- 16** : `Réinitialisation du mot de passe` : En tant qu'utilisateur du programme, j'aimerais avoir la possibilité de réinitialiser mon mot de passe du compte du site web afin de permettre une meilleure sécurité de mon compte.
 
 
-Réfèrence : R1
+Réfèrence : R2
