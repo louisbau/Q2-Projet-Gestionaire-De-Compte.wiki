@@ -18,4 +18,4 @@
 * [API Documentation](https://github.com/louisbau/Q2-Projet-Gestionaire-De-Compte/wiki/API)
 
 ### LOUIS: 
-*[API effectuer](https://github.com/louisbau/Q2-Projet-Gestionaire-De-Compte/wiki/Api-effecter-LOUIS)
+* [API effectuer](https://github.com/louisbau/Q2-Projet-Gestionaire-De-Compte/wiki/Api-effecter-LOUIS)
