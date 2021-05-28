@@ -27,3 +27,5 @@ Symfony car le framework rend le développement de l'application web encre plus 
 # Faker : 
 
 Faker est une bibliothèque JavaScript pour générer de fausses données. Les fausses données sont utiles lors de la création et du test de notre application. Faker peut générer de fausses données pour divers domaines, nom , email, etc...
+
+Réfèrence : R3
