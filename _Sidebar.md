@@ -14,8 +14,10 @@
 * [Technologies Backend (Coté Serveur)](https://github.com/louisbau/Q2-Projet-Gestionaire-De-Compte/wiki/Technologies-Backend-(cot%C3%A9-Serveur))
 * [Technologies Frontend (Coté Client)](https://github.com/louisbau/Q2-Projet-Gestionaire-De-Compte/wiki/Technologies-Frontend-(Cot%C3%A9-Client))
 * [Base de données](https://github.com/louisbau/Q2-Projet-Gestionaire-De-Compte/wiki/Base-de-donn%C3%A9es)
-* [Arborescence et fichiers utilisés](https://github.com/louisbau/Q2-Projet-Gestionaire-De-Compte/wiki/Arborescence-et-fichiers-utilis%C3%A9s)
-* [API Documentation](https://github.com/louisbau/Q2-Projet-Gestionaire-De-Compte/wiki/API)
+
 
 ### LOUIS: 
 * [API effectuer](https://github.com/louisbau/Q2-Projet-Gestionaire-De-Compte/wiki/Api-effecter-LOUIS)
+* [Arborescence et fichiers utilisés](https://github.com/louisbau/Q2-Projet-Gestionaire-De-Compte/wiki/Arborescence-et-fichiers-utilis%C3%A9s)
+* [API Documentation](https://github.com/louisbau/Q2-Projet-Gestionaire-De-Compte/wiki/API)
+
